@@ -1,0 +1,5 @@
+# compiled stuff
+*.exe
+
+# vs
+.vscode/
