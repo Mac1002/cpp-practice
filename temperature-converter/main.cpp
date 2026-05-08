@@ -11,9 +11,19 @@ int main()
     
     std::string inputUnit;
     if (heatUnit == 'c'){
-        inputUnit = "Fehreinheit";
+        inputUnit = "Fehrenheit";
     } else if (heatUnit == 'f') {
         inputUnit = "Celsius";
+    } else {
+        std::cout << "not a valid unit.";
+       return 0;
+    }
+
+    std::string convertedUnit;
+        if (heatUnit == 'c'){
+        convertedUnit = "Celsius";
+    } else if (heatUnit == 'f') {
+        convertedUnit = "Fehrenheit";
     } else {
         std::cout << "not a valid unit.";
        return 0;
@@ -34,7 +44,7 @@ int main()
         result = (temperature * 9/5) + 32;
     }
 
-    std::cout << "Temperature is : " << result << " " << inputUnit;
+    std::cout << "Temperature is : " << result << " " << convertedUnit;
     std::cout << "\n*********************";
 
     return 0;
